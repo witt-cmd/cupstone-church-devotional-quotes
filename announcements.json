@@ -1,8 +1,8 @@
 [ {
-    id : 1,
-    title : "Sunday Worship & Communion Service",
-    date : "Sunday • 09:30 AM",
-    body : "Join us at Cupstone Tabernacle for Sunday morning worship, prayer, and the preaching of the Word.",
-    priority : "Important"
+    "id" : 1,
+    "title" : "Sunday Worship & Communion Service",
+    "date" : "Sunday • 09:30 AM",
+    "body" : "Join us at Cupstone Tabernacle for Sunday morning worship, prayer, and the preaching of the Word.",
+    "priority" : "Important"
   }
 ]
